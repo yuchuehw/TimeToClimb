@@ -1,0 +1,9 @@
+[project]
+name = "wing_sizing"
+version = "0.0.0"
+description = "Wing sizing helper package"
+
+[tool.pytest.ini_options]
+minversion = "6.0"
+addopts = "-q"
+

@@ -1,0 +1,23 @@
+{
+  "fuselage_sf": 811.55,
+  "nacelle_sf": 159.87,
+  "nacelle_count": 2,
+  "vert_tail_sf": 128.53,
+  "horiz_tail_sf": 157.26,
+  "engine_thrust": 19500.0,
+  "engine_count": 2,
+  "weight": 50706.0,
+  "climb_from": 0.0,
+  "climb_to": 29527.0,
+  "climb_speed": 400.0,
+  "Cd0": 0.02,
+  "k": 0.045,
+  "min_weight_kg": 25000.0,
+  "max_weight_kg": 35000.0,
+  "min_payload_kg": 1000.0,
+  "target_height_m": 9000.0,
+  "sfc": 0.5,
+  "CL_max": 1.6,
+  "cruise_speed": 750.0,
+  "max_wing_area": 2000.0
+}
